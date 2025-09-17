@@ -1,0 +1,7 @@
+{
+  "title": "IDS pour Attaques DoS sur Réseau Local",
+  "description": "Système de détection d'intrusions (IDS) visant les attaques par déni de service (DoS) sur un réseau local. Le projet capture les paquets réseau avec Scapy, extrait des caractéristiques détaillées des flux TCP, applique un modèle pré-entraîné combinant PCA et arbre de décision, et déclenche des alertes par WhatsApp et email en cas de détection d'attaque. L’IDS analyse les statistiques de paquets, les flags TCP, les durées de flux et les ratios up/down pour identifier les anomalies.",
+  "technologies": ["Python", "Scapy", "Pandas", "NumPy", "PCA", "Arbre de Décision", "Flask", "SMTP", "API WhatsApp"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/cIqZyu7BSE8",
+  "liveUrl": "http://127.0.0.1:5000"
+}
